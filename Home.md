@@ -2,7 +2,7 @@ Dit is the-startup-responsive-interactieve-website wiki
 
 ## Navigeer 🧭  
 * **[Analyseren 💭](https://github.com/aliceafanasieva/the-startup-responsive-interactieve-website/wiki/1.-Analyseren-✏%EF%B8%8F)**
-* **Ontwerpen** 🎨
+* **[Ontwerpen](https://github.com/aliceafanasieva/the-startup-responsive-interactieve-website/wiki/2.-Ontwerpen-🎨#inleiding)** 🎨
 * **Bouwen** 🏗️ 
 * **Integreren** 📤 
 * **Testen** 🧪 
